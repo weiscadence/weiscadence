@@ -29,7 +29,7 @@ Counted from the GitHub API on <!--asof-->2026-11-30<!--/asof-->, across [@weisc
 - Thue's theorem for square-free binary forms ([#19184](https://github.com/TauCetiProject/TauCeti/pull/19184))
 - The Hermite functions form a Hilbert basis of L²(ℝ) ([#1333](https://github.com/TauCetiProject/TauCeti/pull/1333))
 - A roadmap for the Laguerre and Jacobi orthogonal polynomials and their L² bases, approved by a human reviewer ([TauCetiRoadmap#117](https://github.com/TauCetiProject/TauCetiRoadmap/pull/117))
-- A roadmap for equidistribution and the three-gap theorem, approved by a human reviewer ([TauCetiRoadmap#2112](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2112)). The proof is in progress.
+- A roadmap for equidistribution and the three-gap theorem, approved by a human reviewer ([TauCetiRoadmap#2112](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2112)), and then the three-gap theorem itself ([#46921](https://github.com/TauCetiProject/TauCeti/pull/46921)).
 
 Also open: statement PRs in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aweiscadence).
 
@@ -41,6 +41,7 @@ Also open: statement PRs in [formal-conjectures](https://github.com/google-deepm
 - [diofant](https://github.com/diofant/diofant/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence): <!--n:human@diofant/diofant-->2<!--/n-->
 - [anchor](https://github.com/otter-sec/anchor/pull/5360): <!--n:human@otter-sec/anchor-->1<!--/n-->
 - [physlib](https://github.com/leanprover-community/physlib/pull/2168): <!--n:human@leanprover-community/physlib-->1<!--/n-->
+- [ArkLib](https://github.com/Verified-zkEVM/ArkLib/pull/1617): <!--n:human@Verified-zkEVM/ArkLib-->1<!--/n-->
 - [clean](https://github.com/Verified-zkEVM/clean/pull/515): <!--n:human@Verified-zkEVM/clean-->1<!--/n-->
 - Tari: <!--n:human@tari-project/special_contributions-->1<!--/n--> bounty-ledger entry
 
