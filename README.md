@@ -18,9 +18,9 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->85<!--/n--> pull requests opened, <!--n:landed-->42<!--/n--> landed, <!--n:open-->29<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
+**<!--n:total-->85<!--/n--> pull requests opened, <!--n:landed-->44<!--/n--> landed, <!--n:open-->27<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
 
-Counted from the GitHub API on <!--asof-->2026-11-29<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
+Counted from the GitHub API on <!--asof-->2026-11-30<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
@@ -33,7 +33,7 @@ Counted from the GitHub API on <!--asof-->2026-11-29<!--/asof-->, across [@weisc
 
 Also open: statement PRs in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aweiscadence).
 
-### Merged by human maintainers: <!--n:landed_human-->15<!--/n-->
+### Merged by human maintainers: <!--n:landed_human-->16<!--/n-->
 
 - [abx](https://github.com/ArtBlocks/abx/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence) (Art Blocks): <!--n:human@ArtBlocks/abx-->5<!--/n-->
 - [cslib](https://github.com/leanprover/cslib/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence): <!--n:human@leanprover/cslib-->2<!--/n-->
