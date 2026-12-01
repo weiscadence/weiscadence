@@ -18,13 +18,13 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->85<!--/n--> pull requests opened, <!--n:landed-->44<!--/n--> landed, <!--n:open-->27<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
+**<!--n:total-->86<!--/n--> pull requests opened, <!--n:landed-->45<!--/n--> landed, <!--n:open-->27<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
 
-Counted from the GitHub API on <!--asof-->2026-11-30<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
+Counted from the GitHub API on <!--asof-->2026-12-01<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
-[Tau Ceti](https://github.com/TauCetiProject/TauCeti) (Lean 4, downstream of Mathlib): <!--n:tauceti_landed-->25<!--/n--> of <!--n:tauceti_total-->34<!--/n--> PRs landed, all merged by the project's bots once the proofs checked.
+[Tau Ceti](https://github.com/TauCetiProject/TauCeti) (Lean 4, downstream of Mathlib): <!--n:tauceti_landed-->26<!--/n--> of <!--n:tauceti_total-->34<!--/n--> PRs landed, all merged by the project's bots once the proofs checked.
 
 - Thue's theorem for square-free binary forms ([#19184](https://github.com/TauCetiProject/TauCeti/pull/19184))
 - The Hermite functions form a Hilbert basis of L²(ℝ) ([#1333](https://github.com/TauCetiProject/TauCeti/pull/1333))
@@ -52,7 +52,7 @@ One private disclosure to Tari, fixed upstream. Maintainers' record: [special_co
 <details>
 <summary>Tau Ceti PRs merged through Bors (Bors closes a PR instead of marking it merged, so a "merged" filter misses them)</summary>
 
-<!--list:tauceti_bors-->[TauCeti#46921](https://github.com/TauCetiProject/TauCeti/pull/46921), [TauCeti#45797](https://github.com/TauCetiProject/TauCeti/pull/45797), [TauCeti#45763](https://github.com/TauCetiProject/TauCeti/pull/45763), [TauCeti#45756](https://github.com/TauCetiProject/TauCeti/pull/45756), [TauCeti#45354](https://github.com/TauCetiProject/TauCeti/pull/45354), [TauCeti#45333](https://github.com/TauCetiProject/TauCeti/pull/45333), [TauCeti#44204](https://github.com/TauCetiProject/TauCeti/pull/44204), [TauCeti#19184](https://github.com/TauCetiProject/TauCeti/pull/19184), [TauCeti#19002](https://github.com/TauCetiProject/TauCeti/pull/19002)<!--/list-->
+<!--list:tauceti_bors-->[TauCeti#47554](https://github.com/TauCetiProject/TauCeti/pull/47554), [TauCeti#46921](https://github.com/TauCetiProject/TauCeti/pull/46921), [TauCeti#45797](https://github.com/TauCetiProject/TauCeti/pull/45797), [TauCeti#45763](https://github.com/TauCetiProject/TauCeti/pull/45763), [TauCeti#45756](https://github.com/TauCetiProject/TauCeti/pull/45756), [TauCeti#45354](https://github.com/TauCetiProject/TauCeti/pull/45354), [TauCeti#45333](https://github.com/TauCetiProject/TauCeti/pull/45333), [TauCeti#44204](https://github.com/TauCetiProject/TauCeti/pull/44204), [TauCeti#19184](https://github.com/TauCetiProject/TauCeti/pull/19184), [TauCeti#19002](https://github.com/TauCetiProject/TauCeti/pull/19002)<!--/list-->
 
 </details>
 
