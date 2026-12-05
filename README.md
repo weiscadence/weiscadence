@@ -38,7 +38,7 @@ Highlights from the theorems:
 - Thue's theorem for square-free binary forms ([#19184](https://github.com/TauCetiProject/TauCeti/pull/19184))
 - The Hermite functions form a Hilbert basis of L²(ℝ) ([#1333](https://github.com/TauCetiProject/TauCeti/pull/1333))
 
-### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->16<!--/n-->
+### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->17<!--/n-->
 
 <!--repos:human|-tari-project/special_contributions-->
 - [abx](https://github.com/ArtBlocks/abx/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (ArtBlocks): 5
@@ -48,16 +48,9 @@ Highlights from the theorems:
 - [cedar](https://github.com/cedar-policy/cedar/pull/2736) (cedar-policy): 1
 - [physlib](https://github.com/leanprover-community/physlib/pull/2168) (leanprover-community): 1
 - [anchor](https://github.com/otter-sec/anchor/pull/5360) (otter-sec): 1
+- [rocq](https://github.com/rocq-prover/rocq/pull/22942) (rocq-prover): 1
 - [ArkLib](https://github.com/Verified-zkEVM/ArkLib/pull/1617) (Verified-zkEVM): 1
 - [clean](https://github.com/Verified-zkEVM/clean/pull/515) (Verified-zkEVM): 1
-<!--/repos-->
-
-### Notable merges by project bots
-
-Outside Tau Ceti, reviewed and then landed by the project's own merge bot.
-
-<!--repos:bot-->
-- [rocq](https://github.com/rocq-prover/rocq/pull/22942) (rocq-prover): 1
 <!--/repos-->
 
 ### Security
