@@ -40,15 +40,25 @@ Highlights from the theorems:
 
 ### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->16<!--/n-->
 
-- [abx](https://github.com/ArtBlocks/abx/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence) (Art Blocks): <!--n:human@ArtBlocks/abx-->5<!--/n-->
-- [cslib](https://github.com/leanprover/cslib/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence): <!--n:human@leanprover/cslib-->2<!--/n-->
-- [mpmath](https://github.com/mpmath/mpmath/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence): <!--n:human@mpmath/mpmath-->2<!--/n-->
-- [diofant](https://github.com/diofant/diofant/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence): <!--n:human@diofant/diofant-->2<!--/n-->
-- [anchor](https://github.com/otter-sec/anchor/pull/5360): <!--n:human@otter-sec/anchor-->1<!--/n-->
-- [physlib](https://github.com/leanprover-community/physlib/pull/2168): <!--n:human@leanprover-community/physlib-->1<!--/n-->
-- [ArkLib](https://github.com/Verified-zkEVM/ArkLib/pull/1617): <!--n:human@Verified-zkEVM/ArkLib-->1<!--/n-->
-- [clean](https://github.com/Verified-zkEVM/clean/pull/515): <!--n:human@Verified-zkEVM/clean-->1<!--/n-->
-- [cedar](https://github.com/cedar-policy/cedar/pull/2736) (AWS): <!--n:human@cedar-policy/cedar-->1<!--/n-->
+<!--repos:human|-tari-project/special_contributions-->
+- [abx](https://github.com/ArtBlocks/abx/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (ArtBlocks): 5
+- [diofant](https://github.com/diofant/diofant/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (diofant): 2
+- [cslib](https://github.com/leanprover/cslib/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (leanprover): 2
+- [mpmath](https://github.com/mpmath/mpmath/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (mpmath): 2
+- [cedar](https://github.com/cedar-policy/cedar/pull/2736) (cedar-policy): 1
+- [physlib](https://github.com/leanprover-community/physlib/pull/2168) (leanprover-community): 1
+- [anchor](https://github.com/otter-sec/anchor/pull/5360) (otter-sec): 1
+- [ArkLib](https://github.com/Verified-zkEVM/ArkLib/pull/1617) (Verified-zkEVM): 1
+- [clean](https://github.com/Verified-zkEVM/clean/pull/515) (Verified-zkEVM): 1
+<!--/repos-->
+
+### Notable merges by project bots
+
+Outside Tau Ceti, reviewed and then landed by the project's own merge bot.
+
+<!--repos:bot-->
+- [rocq](https://github.com/rocq-prover/rocq/pull/22942) (rocq-prover): 1
+<!--/repos-->
 
 ### Security
 
