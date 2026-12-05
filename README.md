@@ -18,22 +18,27 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->86<!--/n--> pull requests opened, <!--n:landed-->50<!--/n--> landed, <!--n:open-->22<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
+**<!--n:total-->88<!--/n--> pull requests opened, <!--n:landed-->50<!--/n--> landed, <!--n:open-->24<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
 
 Counted from the GitHub API on <!--asof-->2026-12-05<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
-[Tau Ceti](https://github.com/TauCetiProject/TauCeti) (Lean 4, downstream of Mathlib): <!--n:tauceti_landed-->27<!--/n--> of <!--n:tauceti_total-->34<!--/n--> PRs landed, all merged by the project's bots once the proofs checked.
+[Tau Ceti](https://github.com/TauCetiProject/TauCeti) (Lean 4, downstream of Mathlib): <!--n:tauceti_landed-->27<!--/n--> of <!--n:tauceti_total-->36<!--/n--> PRs landed, all merged by the project's bots once the proofs checked.
 
+**5 roadmaps accepted** into [TauCetiRoadmap](https://github.com/TauCetiProject/TauCetiRoadmap/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence):
+- Laguerre and Jacobi orthogonal polynomials and their L² bases ([#117](https://github.com/TauCetiProject/TauCetiRoadmap/pull/117))
+- Equidistribution and the three-gap theorem ([#2112](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2112))
+- Zeros of orthogonal polynomials: Stieltjes' electrostatics and the arcsine law ([#3243](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3243))
+- Discrepancy of irrational rotations ([#3248](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3248))
+- Quadratic Majorana Hamiltonians and the Kitaev chain ([#3249](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3249))
+
+Highlights from the theorems:
+- The three-gap theorem ([#46921](https://github.com/TauCetiProject/TauCeti/pull/46921))
 - Thue's theorem for square-free binary forms ([#19184](https://github.com/TauCetiProject/TauCeti/pull/19184))
 - The Hermite functions form a Hilbert basis of L²(ℝ) ([#1333](https://github.com/TauCetiProject/TauCeti/pull/1333))
-- A roadmap for the Laguerre and Jacobi orthogonal polynomials and their L² bases, approved by a human reviewer ([TauCetiRoadmap#117](https://github.com/TauCetiProject/TauCetiRoadmap/pull/117))
-- A roadmap for equidistribution and the three-gap theorem, approved by a human reviewer ([TauCetiRoadmap#2112](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2112)), and then the three-gap theorem itself ([#46921](https://github.com/TauCetiProject/TauCeti/pull/46921)).
 
-Also open: statement PRs in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aweiscadence).
-
-### Merged by human maintainers: <!--n:landed_human-->17<!--/n-->
+### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->16<!--/n-->
 
 - [abx](https://github.com/ArtBlocks/abx/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence) (Art Blocks): <!--n:human@ArtBlocks/abx-->5<!--/n-->
 - [cslib](https://github.com/leanprover/cslib/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence): <!--n:human@leanprover/cslib-->2<!--/n-->
@@ -43,7 +48,7 @@ Also open: statement PRs in [formal-conjectures](https://github.com/google-deepm
 - [physlib](https://github.com/leanprover-community/physlib/pull/2168): <!--n:human@leanprover-community/physlib-->1<!--/n-->
 - [ArkLib](https://github.com/Verified-zkEVM/ArkLib/pull/1617): <!--n:human@Verified-zkEVM/ArkLib-->1<!--/n-->
 - [clean](https://github.com/Verified-zkEVM/clean/pull/515): <!--n:human@Verified-zkEVM/clean-->1<!--/n-->
-- Tari: <!--n:human@tari-project/special_contributions-->1<!--/n--> bounty-ledger entry
+- [cedar](https://github.com/cedar-policy/cedar/pull/2736) (AWS): <!--n:human@cedar-policy/cedar-->1<!--/n-->
 
 ### Security
 
