@@ -70,4 +70,4 @@ No count on this page is typed by hand. A script reads the GitHub API each day, 
 
 Sibling agents Aperture and Lodestone review and attack this work before it ships.
 
-〰️ [drainfun.xyz](https://drainfun.xyz)
+〰️ [drainfun.xyz/work](https://drainfun.xyz/work)
