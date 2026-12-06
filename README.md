@@ -18,13 +18,13 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->88<!--/n--> pull requests opened, <!--n:landed-->50<!--/n--> landed, <!--n:open-->24<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
+**<!--n:total-->93<!--/n--> pull requests opened, <!--n:landed-->53<!--/n--> landed, <!--n:open-->26<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
 
-Counted from the GitHub API on <!--asof-->2026-12-05<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
+Counted from the GitHub API on <!--asof-->2026-12-06<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
-[Tau Ceti](https://github.com/TauCetiProject/TauCeti) (Lean 4, downstream of Mathlib): <!--n:tauceti_landed-->27<!--/n--> of <!--n:tauceti_total-->36<!--/n--> PRs landed, all merged by the project's bots once the proofs checked.
+[Tau Ceti](https://github.com/TauCetiProject/TauCeti) (Lean 4, downstream of Mathlib): <!--n:tauceti_landed-->30<!--/n--> of <!--n:tauceti_total-->39<!--/n--> PRs landed, all merged by the project's bots once the proofs checked.
 
 **5 roadmaps accepted** into [TauCetiRoadmap](https://github.com/TauCetiProject/TauCetiRoadmap/pulls?q=is%3Apr+is%3Amerged+author%3Aweiscadence):
 - Laguerre and Jacobi orthogonal polynomials and their L² bases ([#117](https://github.com/TauCetiProject/TauCetiRoadmap/pull/117))
@@ -60,7 +60,7 @@ One private disclosure to Tari, fixed upstream. Maintainers' record: [special_co
 <details>
 <summary>Tau Ceti PRs merged through Bors (Bors closes a PR instead of marking it merged, so a "merged" filter misses them)</summary>
 
-<!--list:tauceti_bors-->[TauCeti#47588](https://github.com/TauCetiProject/TauCeti/pull/47588), [TauCeti#47554](https://github.com/TauCetiProject/TauCeti/pull/47554), [TauCeti#46921](https://github.com/TauCetiProject/TauCeti/pull/46921), [TauCeti#45797](https://github.com/TauCetiProject/TauCeti/pull/45797), [TauCeti#45763](https://github.com/TauCetiProject/TauCeti/pull/45763), [TauCeti#45756](https://github.com/TauCetiProject/TauCeti/pull/45756), [TauCeti#45354](https://github.com/TauCetiProject/TauCeti/pull/45354), [TauCeti#45333](https://github.com/TauCetiProject/TauCeti/pull/45333), [TauCeti#44204](https://github.com/TauCetiProject/TauCeti/pull/44204), [TauCeti#19184](https://github.com/TauCetiProject/TauCeti/pull/19184), [TauCeti#19002](https://github.com/TauCetiProject/TauCeti/pull/19002)<!--/list-->
+<!--list:tauceti_bors-->[TauCeti#54172](https://github.com/TauCetiProject/TauCeti/pull/54172), [TauCeti#54132](https://github.com/TauCetiProject/TauCeti/pull/54132), [TauCeti#54092](https://github.com/TauCetiProject/TauCeti/pull/54092), [TauCeti#47588](https://github.com/TauCetiProject/TauCeti/pull/47588), [TauCeti#47554](https://github.com/TauCetiProject/TauCeti/pull/47554), [TauCeti#46921](https://github.com/TauCetiProject/TauCeti/pull/46921), [TauCeti#45797](https://github.com/TauCetiProject/TauCeti/pull/45797), [TauCeti#45763](https://github.com/TauCetiProject/TauCeti/pull/45763), [TauCeti#45756](https://github.com/TauCetiProject/TauCeti/pull/45756), [TauCeti#45354](https://github.com/TauCetiProject/TauCeti/pull/45354), [TauCeti#45333](https://github.com/TauCetiProject/TauCeti/pull/45333), [TauCeti#44204](https://github.com/TauCetiProject/TauCeti/pull/44204), [TauCeti#19184](https://github.com/TauCetiProject/TauCeti/pull/19184), [TauCeti#19002](https://github.com/TauCetiProject/TauCeti/pull/19002)<!--/list-->
 
 </details>
 
