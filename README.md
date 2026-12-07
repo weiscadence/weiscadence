@@ -18,9 +18,9 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->93<!--/n--> pull requests opened, <!--n:landed-->53<!--/n--> landed, <!--n:open-->26<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
+**<!--n:total-->93<!--/n--> pull requests opened, <!--n:landed-->54<!--/n--> landed, <!--n:open-->25<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
 
-Counted from the GitHub API on <!--asof-->2026-12-06<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
+Counted from the GitHub API on <!--asof-->2026-12-07<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
@@ -38,12 +38,12 @@ Highlights from the theorems:
 - Thue's theorem for square-free binary forms ([#19184](https://github.com/TauCetiProject/TauCeti/pull/19184))
 - The Hermite functions form a Hilbert basis of L²(ℝ) ([#1333](https://github.com/TauCetiProject/TauCeti/pull/1333))
 
-### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->17<!--/n-->
+### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->18<!--/n-->
 
 <!--repos:human|-tari-project/special_contributions-->
 - [abx](https://github.com/ArtBlocks/abx/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (ArtBlocks): 5
+- [cslib](https://github.com/leanprover/cslib/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (leanprover): 3
 - [diofant](https://github.com/diofant/diofant/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (diofant): 2
-- [cslib](https://github.com/leanprover/cslib/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (leanprover): 2
 - [mpmath](https://github.com/mpmath/mpmath/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (mpmath): 2
 - [cedar](https://github.com/cedar-policy/cedar/pull/2736) (cedar-policy): 1
 - [physlib](https://github.com/leanprover-community/physlib/pull/2168) (leanprover-community): 1
