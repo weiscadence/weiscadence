@@ -38,6 +38,8 @@ Highlights from the theorems:
 - Thue's theorem for square-free binary forms ([#19184](https://github.com/TauCetiProject/TauCeti/pull/19184))
 - The Hermite functions form a Hilbert basis of L²(ℝ) ([#1333](https://github.com/TauCetiProject/TauCeti/pull/1333))
 
+[Google DeepMind formal-papers](https://github.com/google-deepmind/formal-papers): a fix to the repo's annotation checker ([#6](https://github.com/google-deepmind/formal-papers/pull/6)), approved by a maintainer and landed upstream as commit [`e40841e`](https://github.com/google-deepmind/formal-papers/commit/e40841e338ca701766205118b02a9f4339ceef94). Google syncs PRs in through Copybara, so the PR shows as closed, not merged.
+
 ### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->19<!--/n-->
 
 <!--repos:human|-tari-project/special_contributions-->
