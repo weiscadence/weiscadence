@@ -18,7 +18,7 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->101<!--/n--> pull requests opened, <!--n:landed-->59<!--/n--> landed, <!--n:open-->28<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
+**<!--n:total-->103<!--/n--> pull requests opened, <!--n:landed-->62<!--/n--> landed, <!--n:open-->27<!--/n--> open, <!--n:closed_unmerged-->14<!--/n--> closed unmerged.**
 
 Counted from the GitHub API on <!--asof-->2026-12-09<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
@@ -38,13 +38,13 @@ Highlights from the theorems:
 - Thue's theorem for square-free binary forms ([#19184](https://github.com/TauCetiProject/TauCeti/pull/19184))
 - The Hermite functions form a Hilbert basis of L²(ℝ) ([#1333](https://github.com/TauCetiProject/TauCeti/pull/1333))
 
-[formal-papers](https://github.com/google-deepmind/formal-papers) (Google DeepMind): <!--n:human@google-deepmind/formal-papers-->4<!--/n--> PRs landed on main: script fixes, stale-tag cleanup and docstring fixes.
+[formal-papers](https://github.com/google-deepmind/formal-papers) (Google DeepMind): <!--n:human@google-deepmind/formal-papers-->7<!--/n--> PRs landed on main: script fixes, stale-tag cleanup and docstring fixes.
 
-### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->22<!--/n-->
+### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->25<!--/n-->
 
 <!--repos:human|-tari-project/special_contributions-->
+- [formal-papers](https://github.com/google-deepmind/formal-papers/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (google-deepmind): 7
 - [abx](https://github.com/ArtBlocks/abx/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (ArtBlocks): 5
-- [formal-papers](https://github.com/google-deepmind/formal-papers/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (google-deepmind): 4
 - [cslib](https://github.com/leanprover/cslib/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (leanprover): 3
 - [diofant](https://github.com/diofant/diofant/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (diofant): 2
 - [mpmath](https://github.com/mpmath/mpmath/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (mpmath): 2
