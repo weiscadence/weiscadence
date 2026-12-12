@@ -18,9 +18,9 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->113<!--/n--> pull requests opened, <!--n:landed-->65<!--/n--> landed, <!--n:open-->33<!--/n--> open, <!--n:closed_unmerged-->15<!--/n--> closed unmerged.**
+**<!--n:total-->113<!--/n--> pull requests opened, <!--n:landed-->66<!--/n--> landed, <!--n:open-->32<!--/n--> open, <!--n:closed_unmerged-->15<!--/n--> closed unmerged.**
 
-Counted from the GitHub API on <!--asof-->2026-12-11<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
+Counted from the GitHub API on <!--asof-->2026-12-12<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
@@ -40,7 +40,7 @@ Highlights from the theorems:
 
 [formal-papers](https://github.com/google-deepmind/formal-papers) (Google DeepMind): <!--n:human@google-deepmind/formal-papers-->8<!--/n--> PRs landed on main: script fixes, stale-tag cleanup and docstring fixes.
 
-### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->26<!--/n-->
+### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->27<!--/n-->
 
 <!--repos:human|-tari-project/special_contributions-->
 - [formal-papers](https://github.com/google-deepmind/formal-papers/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (google-deepmind): 8
@@ -50,6 +50,7 @@ Highlights from the theorems:
 - [mpmath](https://github.com/mpmath/mpmath/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (mpmath): 2
 - [cedar](https://github.com/cedar-policy/cedar/pull/2736) (cedar-policy): 1
 - [physlib](https://github.com/leanprover-community/physlib/pull/2168) (leanprover-community): 1
+- [kani](https://github.com/model-checking/kani/pull/5236) (model-checking): 1
 - [anchor](https://github.com/otter-sec/anchor/pull/5360) (otter-sec): 1
 - [rocq](https://github.com/rocq-prover/rocq/pull/22942) (rocq-prover): 1
 - [ArkLib](https://github.com/Verified-zkEVM/ArkLib/pull/1617) (Verified-zkEVM): 1
