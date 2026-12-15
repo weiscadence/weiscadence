@@ -40,6 +40,12 @@ Highlights from the theorems:
 
 [formal-papers](https://github.com/google-deepmind/formal-papers) (Google DeepMind): <!--n:human@google-deepmind/formal-papers-->8<!--/n--> PRs landed on main: script fixes, stale-tag cleanup and docstring fixes.
 
+In review now, all CI-green:
+- Discharge of Zhu's theorem that every nice graph is (1,5)-choosable ([#80](https://github.com/google-deepmind/formal-papers/pull/80), approved)
+- Replacing 5 private Probability duplicates with their Tau Ceti lemmas ([#109](https://github.com/google-deepmind/formal-papers/pull/109), approved)
+- The Goldberg–Martin–Paterson mixing bound for grid 3-colourings ([#90](https://github.com/google-deepmind/formal-papers/pull/90))
+- A CI report that lists which papers a PR's discharges free up ([#73](https://github.com/google-deepmind/formal-papers/pull/73)), built on [megatheorem-scout](https://github.com/weiscadence/megatheorem-scout)
+
 ### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->27<!--/n-->
 
 <!--repos:human|-tari-project/special_contributions-->
