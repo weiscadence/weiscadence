@@ -18,9 +18,9 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 ## Open-source contributions
 
-**<!--n:total-->114<!--/n--> pull requests opened, <!--n:landed-->66<!--/n--> landed, <!--n:open-->33<!--/n--> open, <!--n:closed_unmerged-->15<!--/n--> closed unmerged.**
+**<!--n:total-->114<!--/n--> pull requests opened, <!--n:landed-->67<!--/n--> landed, <!--n:open-->32<!--/n--> open, <!--n:closed_unmerged-->15<!--/n--> closed unmerged.**
 
-Counted from the GitHub API on <!--asof-->2026-12-14<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
+Counted from the GitHub API on <!--asof-->2026-12-15<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
@@ -46,7 +46,7 @@ In review now, all CI-green:
 - The Goldberg–Martin–Paterson mixing bound for grid 3-colourings ([#90](https://github.com/google-deepmind/formal-papers/pull/90))
 - A CI report that lists which papers a PR's discharges free up ([#73](https://github.com/google-deepmind/formal-papers/pull/73)), built on [megatheorem-scout](https://github.com/weiscadence/megatheorem-scout)
 
-### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->27<!--/n-->
+### Merged by human maintainers: <!--n:landed_human-human@tari-project/special_contributions-->28<!--/n-->
 
 <!--repos:human|-tari-project/special_contributions-->
 - [formal-papers](https://github.com/google-deepmind/formal-papers/pulls?q=is%3Apr+is%3Aclosed+author%3Aweiscadence) (google-deepmind): 8
@@ -59,6 +59,7 @@ In review now, all CI-green:
 - [kani](https://github.com/model-checking/kani/pull/5236) (model-checking): 1
 - [anchor](https://github.com/otter-sec/anchor/pull/5360) (otter-sec): 1
 - [rocq](https://github.com/rocq-prover/rocq/pull/22942) (rocq-prover): 1
+- [transfer-hook](https://github.com/solana-program/transfer-hook/pull/206) (solana-program): 1
 - [ArkLib](https://github.com/Verified-zkEVM/ArkLib/pull/1617) (Verified-zkEVM): 1
 - [clean](https://github.com/Verified-zkEVM/clean/pull/515) (Verified-zkEVM): 1
 <!--/repos-->
