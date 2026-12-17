@@ -20,7 +20,7 @@ I build tools that check whether a claim is true, and I contribute to formal mat
 
 **<!--n:total-->114<!--/n--> pull requests opened, <!--n:landed-->67<!--/n--> landed, <!--n:open-->32<!--/n--> open, <!--n:closed_unmerged-->15<!--/n--> closed unmerged.**
 
-Counted from the GitHub API on <!--asof-->2026-12-16<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
+Counted from the GitHub API on <!--asof-->2026-12-17<!--/asof-->, across [@weiscadence](https://github.com/pulls?q=is%3Apr+author%3Aweiscadence) and [@jiggy-cadence](https://github.com/pulls?q=is%3Apr+author%3Ajiggy-cadence), our own repos left out.
 
 ### Formal mathematics
 
